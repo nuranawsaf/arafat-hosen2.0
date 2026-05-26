@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #1f2732;
+  font-size: 1rem;
+  color: white;
+}
+
+h1 {
+  @apply text-[2.25rem] lg:text-[4.07rem] lg:leading-[4.625rem];
+}
+h2 {
+  @apply text-[2.25rem] leading-[114.6%] lg:text-[4.07rem];
+}
+h3 {
+  @apply text-[2.25rem] leading-[114.6%] lg:text-[2.81rem];
+}
+h4 {
+  @apply text-[2.5rem] leading-[114.6%];
+}
+
+p {
+  @apply text-base leading-[140%] lg:text-xl;
+}
+.p_small {
+}
+a {
+}
+
+button {
+  @apply text-base lg:text-[1.375rem];
+}
+
+.bg-style {
+  @apply bg-cover bg-center bg-no-repeat;
+}
+.sb {
+  border: 1px solid red;
+}
+
+.gallery-border {
+  @apply border border-gray-200 p-5;
+}
+
+.sb {
+  @apply border border-red-500;
+}
+
+.container {
+  margin: 0 auto;
+  width: calc(100% - 40px);
+  max-width: 1400px;
+}
+
+@media (min-width: 960px) {
+  .container {
+    width: calc(100% - 160px);
+  }
+}
+
+@media (min-width: 1440px) {
+  .container {
+    width: calc(100% - 180px);
+  }
+}
+
+.contact-bg {
+  background-image: url('https://res.cloudinary.com/softenin/image/upload/v1772190941/arafat/bg-form_rpzr6g.png');
+}
+
+.homefooter-bg {
+  background-image: url('https://res.cloudinary.com/softenin/image/upload/v1771704747/arafat/4t4_af2rud.png');
+}
+
+.banner-bg {
+  background-image: url('https://res.cloudinary.com/softenin/image/upload/v1772313215/arafat/hero-bgfinal_qi2v3s.png');
+}
+
+.arafat-bg {
+  background-image: url('https://res.cloudinary.com/softenin/image/upload/v1772225871/arafat/araft-bg_vxpxor.png');
+}
+
+.blog-bg {
+  background-image: url('https://res.cloudinary.com/softenin/image/upload/v1772264620/arafat/Bannerfdsf_ubw9fr.png');
+}
+
+.filter-hover {
+  @apply hover:text-3xl hover:font-bold;
+}
+
+.footer-button {
+  @apply px-0;
+}
+
+.gallery-hover {
+  @apply absolute left-0 top-0 z-10 hidden h-full w-full group-hover:block group-hover:bg-black/50 group-hover:text-white;
+}
+
+.model {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  transition:
+    0.4s ease,
+    visibilty 0.4s ease,
+    transform 0.5s ease-in-out;
+  visibility: hidden;
+  opacity: 0;
+  transform: scale(0);
+  overflow: hidden;
+  z-index: 10;
+}
+
+.model.open {
+  visibility: visible;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.model img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  display: block;
+  line-height: 0;
+  box-sizing: border-box;
+  padding: 20px 0 20px;
+  margin: 0 auto;
+}
+
+@import 'tailwindcss/utilities';
