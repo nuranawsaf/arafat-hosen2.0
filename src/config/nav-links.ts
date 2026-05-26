@@ -1,4 +1,4 @@
-import { INavLink, ITopNavLink } from '@/types';
+import { INavLink } from '@/types';
 
 export const navLinks: INavLink[] = [
   {

@@ -1,7 +1,5 @@
 import React from 'react';
 
-import BrandLogo from '@/components/brand-logo';
-
 import { NavMenu } from '../nav-menu';
 
 const DesktopNavbar = () => {

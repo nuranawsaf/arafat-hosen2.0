@@ -2,16 +2,12 @@ import { useEffect, useState } from 'react';
 
 import { IOffice, IOfficeEntry } from '@/types';
 
-import { getOfficeEntry, getOffices } from '@/server/get';
-
 export const useGetOffice = () => {
-  const [data, setData] = useState<IOffice[]>([]);
+  const [data] = useState<IOffice[]>([]);
 
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const result = await getOffices();
-        setData(result);
       } catch (error) {
         console.error('Error fetching office :', error);
       }
@@ -23,13 +19,11 @@ export const useGetOffice = () => {
 };
 
 export const useGetOfficeEntry = (category: string) => {
-  const [data, setData] = useState<IOfficeEntry[]>([]);
+  const [data] = useState<IOfficeEntry[]>([]);
 
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const result = await getOfficeEntry(category);
-        setData(result);
       } catch (error) {
         console.error('Error fetching office entry:', error);
       }

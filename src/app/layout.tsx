@@ -1,6 +1,5 @@
 import { Inter, Poppins } from 'next/font/google';
 
-import { siteConfig } from '@/config/site';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import { Toaster } from 'sonner';
 

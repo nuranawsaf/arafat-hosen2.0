@@ -1,9 +1,5 @@
 import React from 'react';
 
-import Link from 'next/link';
-
-import { topNavLinks } from '@/config/nav-links';
-
 import BrandLogo from '../brand-logo';
 
 const TopNavbar = () => {
